@@ -1,0 +1,11 @@
+{
+  "name": "dinosaur-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Google Dinosaur Game clone — HTML, CSS, and JavaScript",
+  "author": "Muhammad Ali",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}

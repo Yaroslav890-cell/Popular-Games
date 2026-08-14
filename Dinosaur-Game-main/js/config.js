@@ -1,0 +1,18 @@
+export const GAME_CONFIG = {
+  dinoLeft: 80,
+  dinoWidth: 90,
+  dinoHeight: 90,
+  jumpHeight: 130,
+  jumpDuration: 480,
+  gravity: 0,
+  groundRatio: 0.45,
+  initialSpeed: 6,
+  maxSpeed: 18,
+  speedIncrement: 0.003,
+  initialSpawnMs: 2200,
+  minSpawnMs: 900,
+  spawnDecrement: 8,
+  scoreTickMs: 100,
+  collisionPadding: 18,
+  hitboxShrink: 12,
+};

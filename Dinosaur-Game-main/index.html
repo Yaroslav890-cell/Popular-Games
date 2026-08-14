@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="NEON DINO — a premium endless runner experience. Jump, survive, dominate the leaderboard.">
+  <meta name="author" content="Muhammad Ali">
+  <meta name="theme-color" content="#0a0a12">
+  <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <title>NEON DINO — Premium Runner</title>
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- INTRO -->
+  <section id="intro-screen" class="screen intro-screen active">
+    <div class="intro-card">
+      <div class="intro-badge">PREMIUM EDITION</div>
+      <img class="intro-logo" src="assets/images/logo.jpg" alt="Neon Dino logo" width="120" height="120">
+      <h1 class="intro-title">NEON<span>DINO</span></h1>
+      <p class="intro-tagline">The endless runner reimagined</p>
+      <p class="intro-credit">Crafted by Muhammad Ali</p>
+
+      <div class="intro-stats">
+        <div class="stat-pill">
+          <span class="stat-label">Best Run</span>
+          <span id="intro-high-score" class="stat-value">0</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">Total Runs</span>
+          <span id="intro-total-runs" class="stat-value">0</span>
+        </div>
+      </div>
+
+      <div class="intro-controls-hint">
+        <kbd>SPACE</kbd> / <kbd>↑</kbd> Jump &nbsp;·&nbsp; <kbd>P</kbd> Pause &nbsp;·&nbsp; Tap on mobile
+      </div>
+
+      <button id="start-btn" class="btn btn-primary btn-glow" type="button">
+        <span class="btn-shine"></span>
+        Enter The Run
+      </button>
+    </div>
+  </section>
+
+  <!-- GAME -->
+  <section id="game-screen" class="screen game-screen">
+    <header class="hud">
+      <div class="hud-left">
+        <button id="pause-btn" class="icon-btn" type="button" aria-label="Pause game" title="Pause (P)">
+          <svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+        </button>
+        <button id="menu-btn" class="icon-btn" type="button" aria-label="Return to menu" title="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        </button>
+      </div>
+
+      <div class="hud-center">
+        <div class="score-block">
+          <span class="score-label">SCORE</span>
+          <span id="score" class="score-value">0</span>
+        </div>
+        <div class="score-block score-block--secondary">
+          <span class="score-label">BEST</span>
+          <span id="hud-high-score" class="score-value">0</span>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <div class="speed-meter">
+          <span class="score-label">SPEED</span>
+          <div class="speed-bar"><div id="speed-fill" class="speed-fill"></div></div>
+          <span id="speed-level" class="speed-level">1</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="arena-wrapper">
+      <div id="game-arena" class="game-arena day-theme">
+        <div class="parallax-layer sky-gradient" aria-hidden="true"></div>
+        <div class="parallax-layer clouds-layer" id="clouds-layer" aria-hidden="true"></div>
+        <div class="parallax-layer mountains-layer" id="mountains-layer" aria-hidden="true"></div>
+        <div class="ground-track" id="ground-track" aria-hidden="true"></div>
+        <div class="ground-line" id="ground-line" aria-hidden="true"></div>
+        <div id="obstacle-layer" class="obstacle-layer"></div>
+        <div id="dino" class="dino" role="img" aria-label="Dinosaur"></div>
+        <div id="game-flash" class="game-flash" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <footer class="control-bar">
+      <button id="music-btn" class="toggle-btn" type="button" aria-pressed="false" data-state="off">
+        <span class="toggle-icon">🎵</span>
+        <span class="toggle-label">Music</span>
+      </button>
+      <button id="sfx-btn" class="toggle-btn active" type="button" aria-pressed="true" data-state="on">
+        <span class="toggle-icon">🔊</span>
+        <span class="toggle-label">SFX</span>
+      </button>
+      <button id="mobile-jump-btn" class="btn btn-jump" type="button">JUMP</button>
+    </footer>
+  </section>
+
+  <!-- PAUSE OVERLAY -->
+  <div id="pause-overlay" class="overlay" hidden>
+    <div class="modal-card">
+      <h2 class="modal-title">Paused</h2>
+      <p class="modal-subtitle">Take a breath. The desert waits.</p>
+      <div class="modal-actions">
+        <button id="resume-btn" class="btn btn-primary" type="button">Resume</button>
+        <button id="pause-menu-btn" class="btn btn-secondary" type="button">Main Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GAME OVER OVERLAY -->
+  <div id="gameover-overlay" class="overlay" hidden>
+    <div class="modal-card modal-card--gameover">
+      <div id="new-record-badge" class="new-record-badge" hidden>🏆 NEW RECORD!</div>
+      <h2 class="modal-title modal-title--crash">CRASHED!</h2>
+      <div class="final-stats">
+        <div class="final-stat">
+          <span class="final-stat-label">Score</span>
+          <span id="final-score" class="final-stat-value">0</span>
+        </div>
+        <div class="final-stat">
+          <span class="final-stat-label">Best</span>
+          <span id="final-best" class="final-stat-value">0</span>
+        </div>
+        <div class="final-stat">
+          <span class="final-stat-label">Distance</span>
+          <span id="final-distance" class="final-stat-value">0m</span>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button id="retry-btn" class="btn btn-primary btn-glow" type="button">Run Again</button>
+        <button id="gameover-menu-btn" class="btn btn-secondary" type="button">Main Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COUNTDOWN -->
+  <div id="countdown" class="countdown" hidden>
+    <span id="countdown-text">3</span>
+  </div>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="assets/audio/Stereo.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="jump-sound" src="assets/audio/jump.wav" preload="auto"></audio>
+  <audio id="collision-sound" src="assets/audio/collide.wav" preload="auto"></audio>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
