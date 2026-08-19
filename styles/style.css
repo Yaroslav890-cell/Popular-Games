@@ -1,3 +1,9 @@
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
 body{
 
 background-image: url(../img/Group\ 141.jpg);
@@ -77,6 +83,8 @@ color: #000000;
     display:block;
     position:relative;
     cursor:pointer;
+       user-select: none;
+    -webkit-user-drag: none;
 }
 
 .circle{
@@ -389,7 +397,7 @@ margin-top: 46px;
 font-weight: 400;
 font-size: 12px;
 line-height: 100%;
-color: #039900;
+color: #000000;
 position: absolute;
 top: 262px;
 left: 800px;
@@ -431,7 +439,7 @@ margin-top: 36px;
 font-weight: 400;
 font-size: 12px;
 line-height: 100%;
-color: #039900;
+color: #000000;
 position: absolute;
 top: 435px;
 left: 800px;
@@ -463,7 +471,7 @@ margin-left: 66px;
 font-weight: 400;
 font-size: 12px;
 line-height: 100%;
-color: #039900;
+color: #000000;
 top: 435px;
 left: 800px;
 text-align: center;
@@ -493,6 +501,10 @@ margin-top: 36px
 .rps-line{
     margin-top: 36px;
 }
+.count-box{
+    display: flex;
+    flex-direction: column;
+}
 
 
 
@@ -510,6 +522,13 @@ font-family: Montserrat Alternates;
 font-size: 12px;
 line-height: 100%;
 padding-left: 10px;
+
+}
+.result{
+color: #7E7E7E;
+box-shadow: none;
+width: 118px;
+padding-left: 30px;
 }
 .calc-btn{
     width: 27px;
@@ -522,6 +541,7 @@ font-weight: 400;
 font-size: 12px;
 line-height: 100%;
 color: #FFFFFF;
+border: none;
 }
 .calc-box{
 display: flex;
@@ -574,8 +594,8 @@ margin-bottom:36px ;
     display: flex;
     justify-content: center;
     align-items: center;
-    top: 1078px;
-    left: 686px;
+    top: 1125px;
+    left: 675px;
 }
 .time-calc-input{
                 display: flex;
@@ -658,6 +678,15 @@ margin-bottom: 36px;
     border-radius: 37px;
     background-color: #5ABB58;
     margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    cursor: url(../img/Vector\ 227.svg) 12 18,auto;
+}
+.ball{
+    position: absolute;
+    transition: left 0.4s ease, top 0.4s ease;
+    user-select: none;
+    -webkit-user-drag: none;
 }
 .football-line{
     margin-top: 36px;
@@ -707,4 +736,39 @@ padding-left: 10px;
 }
 .bigs-numb-line{
     margin-top: 36px;
+}
+
+
+
+.slider-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    margin: 0 auto;
+}
+.slider-title {
+    font-family: Montserrat Alternates;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+color: #000000;
+text-align: center;
+margin-top: 20px;
+margin-bottom: 20px;
+}
+.slider-subtitle {
+        font-family: Montserrat Alternates;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+color: #000000;
+text-align: center;
+}
+.slide{
+    display: flex;
+    flex-direction: column;
+}
+.slider-arrow{
+    background: none;
+    border: none;
 }

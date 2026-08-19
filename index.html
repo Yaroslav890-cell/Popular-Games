@@ -44,54 +44,57 @@
     <hr class="line">
 <section class="born-year">
 <h2 class="born-year-title">Перевір в який рік ти народився</h2>
-<input type="text" class="born-year-input" placeholder="Введіть рік народження">
-<button type="button" class="born-year-btn"> <img src="./img/search.svg" alt="" class="born-year-img"></button>
-<h3 class="born-year-subtitle">Ви народилися у високосний рік!</h3>
+<input type="text" class="born-year-input" placeholder="Введіть рік народження" id="yearInput">
+<button type="button" class="born-year-btn"> <img src="./img/search.svg" alt="" class="born-year-img" id="yearBtn"></button>
+<h3 class="born-year-subtitle" id="yearResult">Введіть рік у поле вводу</h3>
  <hr class="line born-year-line">
   </section>
 <section class="number">
 <h2 class="number-title born-year-title">Вгадай число, яке загадав комп’ютер</h2>
-<input type="text" class="number-input" placeholder="Введіть число">
-<button type="button" class="number-btn ">  <img src="./img/search.svg" alt="" class="born-year-img"></button>
-<h3 class="number-subtitle">Вітаю, ви вгадали число! (number) </h3>
+<input type="text" class="number-input" placeholder="Введіть число" id="numberInput">
+<button type="button" class="number-btn ">  <img src="./img/search.svg" alt="" class="born-year-img" id="numberBtn"></button>
+<h3 class="number-subtitle" id="numberResult" >Введіть число у поле вводу</h3>
 <hr class="number-line line">
   </section>
   <section class="rps">
     <h2 class="rps-title born-year-title">Камінь - ножиці - папір</h2>
     <div class="rps-box">
-    <button type="button" class="rps-btn"><img src="./img/stone 1.svg" alt="" class="rock"></button>
-    <button type="button" class="rps-btn"><img src="./img/scissors 1.svg" alt="" class="scissors"></button>
-    <button type="button" class="rps-btn"><img src="./img/paper 1.svg" alt="" class="paper"></button>
-    <p class="rps-count">Рахунок:
-Комп’ютер - 0 Ви - 0</p>
+    <button type="button" class="rps-btn" id="rock"><img src="./img/stone 1.svg" alt="" class="rock"></button>
+    <button type="button" class="rps-btn" id="scissors"><img src="./img/scissors 1.svg" alt="" class="scissors"></button>
+    <button type="button" class="rps-btn" id="paper"><img src="./img/paper 1.svg" alt="" class="paper"></button>
+    <div class="count-box">
+    <p class="rps-count">Рахунок:</p>
+<p id="playerScore" class="rps-count">Ви - 0</p> 
+<p id="computerScore" class="rps-count">Комп’ютер - 0</p> 
+</div>
     </div>
-    <h3 class="rps-text">Ви виграли раунд!</h3>
-    <button type="button" class="rps-btn-check">Варіант комп’ютера</button>
+    <h3 class="rps-text" id="gameResult">Натисніть свій варіант</h3>
+    <button type="button" class="rps-btn-check" id="computerBtn">Варіант комп’ютера</button>
     <hr class="line rps-line">
   </section>
   <section class="calc">
     <h2 class="calc-title">Калькулятор</h2>
     <div class="calc-box">
-<input type="text" name="" id="" class="calc-input" placeholder="Введіть число">
+<input type="text" name="" id="firstNumber" class="calc-input" placeholder="Введіть число" >
 <div class="calc-wrap">
-<button type="button" class="calc-btn">+</button>
-<button type="button" class="calc-btn">*</button>
-<button type="button" class="calc-btn">-</button>
-<button type="button" class="calc-btn">/</button>
+<button type="button" class="calc-btn" id="plus">+</button>
+<button type="button" class="calc-btn" id="multiply">*</button>
+<button type="button" class="calc-btn" id="minus">-</button>
+<button type="button" class="calc-btn" id="divide">/</button>
 </div>
-<input type="text" name="" id="" class="calc-input" placeholder="Введіть число">
-<button type="button" class="calc-btn">=</button>
-<input type="text" name="" id="" class="calc-input" placeholder="результат">
+<input type="text" name="" id="secondNumber" class="calc-input" placeholder="Введіть число">
+<button type="button" class="calc-btn" id="equals">=</button>
+<p class="calc-input result" id="calcResult"> Результат</p>
 </div>
 <hr class="line calc-line">
   </section>
   <section class="time-calc">
     <h2 class="time-calc-title">Калькулятор часу</h2>
     <div class="time-calc-box">
-<input type="text" class="time-calc-input" placeholder="Введіть число">
-<button type="button" class="time-calc-btn"> <img src="./img/search.svg" alt="" class="time-calc-img"></button>
+<input type="text" class="time-calc-input" placeholder="Введіть число" id="timeInput">
+<button type="button" class="time-calc-btn"> <img src="./img/search.svg" alt="" class="time-calc-img" id="timeBtn"></button>
     <hr class="time-calc-line">
-    <p class="time-calc-text">3 дн. 15:45:01</p>
+    <p class="time-calc-text" id="timeResult">Введіть час(хв)</p>
     </div>
     <hr class="line time-calc-line-2">
   </section>
@@ -104,24 +107,78 @@
   </section>
    <section class="football">
     <h2 class="football-title">Футбол</h2>
-<div class="football-box">
-  <img src="./img/football (1) 1 (1).svg" alt="" class="ball">
+<div class="football-box" id="footballBox">
+  <img src="./img/football (1) 1 (1).svg" alt="" class="ball" id="ball">
 </div>
       <hr class="line football-line">
   </section>
   <section class="bigs-numb">
     <h2 class="bigs-numb">Введіть 3 числа</h2>
     <div class="bigs-numb-box">
-<input type="number" class="bigs-numb-input" placeholder="Введіть число">
-<input type="number" class="bigs-numb-input" placeholder="Введіть число">
-<input type="number" class="bigs-numb-input" placeholder="Введіть число">
+<input type="number" class="bigs-numb-input" placeholder="Введіть число" id="number1">
+<input type="number" class="bigs-numb-input" placeholder="Введіть число" id="number2">
+<input type="number" class="bigs-numb-input" placeholder="Введіть число" id="number3">
 </div>
-    <p class="bigs-numb-text">Найбільше число, яке ви ввели - (число)</p>
+    <p class="bigs-numb-text" id="biggestResult">Введіть числа</p>
 <hr class="line bigs-numb-line">
   </section>
   <section class="7wotw">
     <h2 class="7wotw-title">7 чудес світу</h2>
                                <!-- тут  буде слайдер -->
+                                <div id="slider">
+
+    <button id="prev" class="slider-arrow"> <img src="./img/left.svg" alt=""></button>
+
+    <div id="slides">
+
+        <div class="slide active">
+            <img src="./img/chichen itza.jpg" alt="" class="slider-photo">
+            <h2 class="slider-title">Чичен-Іца</h2>
+            <p class="slider-subtitle">давнє місто майя в Мексиці, відоме великою пірамідою Кукулькана.</p>
+        </div>
+
+        <div class="slide">
+            <img src="./img/the-great-wall-of-china.jpg" alt="" class="slider-photo">
+            <h2 class="slider-title">Великий китайський мур</h2>
+            <p class="slider-subtitle"></p>грандіозна оборонна споруда в Китаї, яку будували протягом багатьох століть для захисту територій.</p>
+        </div>
+
+        <div class="slide">
+            <img src="./img/Petra.jpg" alt="" class="slider-photo">
+            <h2 class="slider-title">Петра</h2>
+            <p class="slider-subtitle"></p>стародавнє місто в Йорданії, відоме будівлями, висіченими прямо в рожево-червоних скелях.</p>
+        </div>
+        <div class="slide">
+            <img src="./img/taj mahal.jpg" alt="" class="slider-photo">
+            <h2 class="slider-title">Тадж-Махал</h2>
+            <p class="slider-subtitle"></p>розкішний мавзолей з білого мармуру в Індії, створений у XVII столітті.</p>
+        </div>
+
+        <div class="slide">
+            <img src="./img/coliseum.jpg" alt="" class="slider-photo">
+            <h2 class="slider-title">Колізей</h2>
+            <p class="slider-subtitle"></p>величезний давньоримський амфітеатр у Римі, де в минулому проходили масштабні видовища.</p>
+        </div>
+        <div class="slide">
+            <img src="./img/Machu-Pikchu.jpg" alt="" class="slider-photo">
+            <h2 class="slider-title">Мачу-Пікчу</h2>
+            <p class="slider-subtitle"></p>загадкове стародавнє місто інків у горах Перу, розташоване високо над долиною.</p>
+        </div>
+
+        <div class="slide">
+            <img src="./img/Jesus-statue.jpg" alt="" class="slider-photo">
+            <h2 class="slider-title">Христос-Спаситель</h2>
+            <p class="slider-subtitle"></p>величезна статуя Ісуса Христа в Ріо-де-Жанейро, що височіє над містом.</p>
+        </div>
+
+    </div>
+
+    <button id="next" class="slider-arrow"> <img src="./img/right.svg" alt=""></button>
+
+    <div id="dots"></div>
+
+</div>
+                                <!-- кінець слайдера -->
                             <hr class="line 7wotw-line">
   </section>
   <section class="scientists">
