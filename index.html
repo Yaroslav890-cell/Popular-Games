@@ -26,7 +26,7 @@
       <ul class="header-list">
 <div class="theme">
 <label class="switch">
-  <input type="checkbox">
+  <input type="checkbox" id="themeSwitch">
   <span class="slider">
       <span class="circle">
           <img class="moon" src="./img/moon.svg" alt="">
@@ -122,10 +122,9 @@
     <p class="bigs-numb-text" id="biggestResult">Введіть числа</p>
 <hr class="line bigs-numb-line">
   </section>
-  <section class="7wotw">
-    <h2 class="7wotw-title">7 чудес світу</h2>
-                               <!-- тут  буде слайдер -->
-                                <div id="slider">
+  <section class="wotw">
+    <h2 class="wotw-title">7 чудес світу</h2>
+                                <div id="slider2">
 
     <button id="prev" class="slider-arrow"> <img src="./img/left.svg" alt=""></button>
 
@@ -140,35 +139,35 @@
         <div class="slide">
             <img src="./img/the-great-wall-of-china.jpg" alt="" class="slider-photo">
             <h2 class="slider-title">Великий китайський мур</h2>
-            <p class="slider-subtitle"></p>грандіозна оборонна споруда в Китаї, яку будували протягом багатьох століть для захисту територій.</p>
+            <p class="slider-subtitle">грандіозна оборонна споруда в Китаї, яку будували протягом багатьох століть для захисту територій.</p>
         </div>
 
         <div class="slide">
             <img src="./img/Petra.jpg" alt="" class="slider-photo">
             <h2 class="slider-title">Петра</h2>
-            <p class="slider-subtitle"></p>стародавнє місто в Йорданії, відоме будівлями, висіченими прямо в рожево-червоних скелях.</p>
+            <p class="slider-subtitle">стародавнє місто в Йорданії, відоме будівлями, висіченими прямо в рожево-червоних скелях.</p>
         </div>
         <div class="slide">
             <img src="./img/taj mahal.jpg" alt="" class="slider-photo">
             <h2 class="slider-title">Тадж-Махал</h2>
-            <p class="slider-subtitle"></p>розкішний мавзолей з білого мармуру в Індії, створений у XVII столітті.</p>
+            <p class="slider-subtitle">розкішний мавзолей з білого мармуру в Індії, створений у XVII столітті.</p>
         </div>
 
         <div class="slide">
             <img src="./img/coliseum.jpg" alt="" class="slider-photo">
             <h2 class="slider-title">Колізей</h2>
-            <p class="slider-subtitle"></p>величезний давньоримський амфітеатр у Римі, де в минулому проходили масштабні видовища.</p>
+            <p class="slider-subtitle">величезний давньоримський амфітеатр у Римі, де в минулому проходили масштабні видовища.</p>
         </div>
         <div class="slide">
             <img src="./img/Machu-Pikchu.jpg" alt="" class="slider-photo">
             <h2 class="slider-title">Мачу-Пікчу</h2>
-            <p class="slider-subtitle"></p>загадкове стародавнє місто інків у горах Перу, розташоване високо над долиною.</p>
+            <p class="slider-subtitle">загадкове стародавнє місто інків у горах Перу, розташоване високо над долиною.</p>
         </div>
 
         <div class="slide">
             <img src="./img/Jesus-statue.jpg" alt="" class="slider-photo">
             <h2 class="slider-title">Христос-Спаситель</h2>
-            <p class="slider-subtitle"></p>величезна статуя Ісуса Христа в Ріо-де-Жанейро, що височіє над містом.</p>
+            <p class="slider-subtitle">величезна статуя Ісуса Христа в Ріо-де-Жанейро, що височіє над містом.</p>
         </div>
 
     </div>
@@ -179,42 +178,63 @@
 
 </div>
                                 <!-- кінець слайдера -->
-                            <hr class="line 7wotw-line">
+                            <hr class="line wotw-line">
   </section>
-  <section class="scientists">
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <div class="scientists wrap"></div>
-    <button type="button" class="scientists-btn"></button>
-    <button type="button" class="scientists-btn"></button>
-    <button type="button" class="scientists-btn"></button>
-    <button type="button" class="scientists-btn"></button>
-    <button type="button" class="scientists-btn"></button>
-    <button type="button" class="scientists-btn"></button>
-    <button type="button" class="scientists-btn"></button>
-    <button type="button" class="scientists-btn"></button>
-    <button type="button" class="scientists-btn"></button>
- 
-  </section>
+<section class="scientists-section">
+  <h2 class="scientists-title">Обери вченого/их</h2>
+  <div class="window-box">
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2"> Albert Einstein 1879-1955</p> <img src="./img/Albert-Einstein.jpg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Isaac Newton 1643-1955</p> <img src="./img/issac.jpg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Galileo  Galilei 1564-1642</p> <img src="./img/galileo-galilei-gettyimages-51246872.jpg" alt=""  class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Marie Curie 1867-1934</p> <img src="./img/marie.jpg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Johannes Kepler 1571-1630</p> <img src="./img/johanes.jpg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Nicolaus Copernicus 1473-1573</p> <img src="./img/nicolas.jpg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Max Planck 1858-1947</p> <img src="./img/max-planck-5e389923-eabc-4724-bfc7-449fc9899a9-resize-750.jpeg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Katherine Blogett 1898-1979</p> <img src="./img/Katharinejpg.jpg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Ada Lvelace 1815-1852</p> <img src="./img/ada.jpg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Sarah E. Goode 1855-1905</p> <img src="./img/sarah.jpg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2">Lise Meither 1878-1968</p> <img src="./img/lise_meitner_natgeo.jpg" alt="" class="scientists-img"></div>
+  <div class="scientists-window" id="scientists-window"> <p class="scientists-btn-2"> Hanna Hammarström 1829-1909</p> <img src="./img/Hanna_Hammarström.jpg" alt="" class="scientists-img"></div>
+</div>
+<div class="scientists-btn-list">
+  <button type="button" class="scientists-btn" id="scientists-btn">Які вчені народилися в 19 ст.</button>
+  <button type="button" class="scientists-btn" id="scientists-btn">Знайти рік народження Albert Einshtein</button>
+  <button type="button" class="scientists-btn" id="scientists-btn">Відсортувати вчених за алфавітом</button>
+  <button type="button" class="scientists-btn" id="scientists-btn">Знайти вчених, прізвища яких починаються на на літеру “С” </button>
+  <button type="button" class="scientists-btn" id="scientists-btn">Відсортувати вчених за кількістю прожитих років</button>
+  <button type="button" class="scientists-btn" id="scientists-btn">Видалити всіх вчених, ім’я яких починається на “А”</button>
+  <button type="button" class="scientists-btn" id="scientists-btn">Знайти вченого, який народився найпізніше</button>
+  <button type="button" class="scientists-btn scientists-btn-big" id="scientists-btn">Знайти вченого, який прожив найдовше і вченого, який прожив найменше</button>
+  <button type="button" class="scientists-btn" id="scientists-btn">Знайти вчених, в яких співпадають перші літери імені і прізвища</button>
+</div>
+
+</section>
+  
   </div>
-  <footer></footer>
+  
+  <footer class="footer"> 
+    <div class="footer-box">
+     <a class="footer-logo"><img src="./img/logo.svg" alt=""></a>
+    <p class="footer-text">Тел: +38 (123) 456 78 90
+E-Mail: codingmagic@gmail.com
+Facebook: CodingMagic
+Twitter: CodingMagic
+Instagram: CodingMagic</p>
+<form action="" class="footer-form">
+<input type="email" name="" id="emailInput" class="footer-input" placeholder="Ваша ел. адреса...">
+<button type="button" class="footer-btn" id="subscribeBtn">Підписатись</button>
+<p class="footer-text-2">*Підписавшись, Ви зможете ортимувати інформаццію про новинки на сайті</p>
+</form>
+    </div>
+  </footer>
   <!----------------------------------------------------- Модалки ---------------------------------------------->
   <!------------------------------------------------------- Menu ------------------------------------------->
   <div class="modal" id="modal">
 <div class="modal-content">
   <ul class="modal-list">
-    <li class="modal-list-item"><button type="button" class="modal-button">Числовий</button></li>
-    <li class="modal-list-item"><button type="button" class="modal-button">ігровий</button></li>
-    <li class="modal-list-item"><button type="button" class="modal-button last">Ознайомчий</button></li>
+    <li class="modal-list-item"><button type="button" id="num-content" class="modal-button">Числовий</button></li>
+    <li class="modal-list-item"><button type="button" id="game-content" class="modal-button">ігровий</button></li>
+    <li class="modal-list-item"><button type="button" id="learn-content" class="modal-button last">Ознайомчий</button></li>
   </ul>
 </div>
   </div>
@@ -240,6 +260,21 @@
   </div>
   </div>
   </div>
+  <!-- ======================================================subscribe========================================================== -->
+   <div class="subscribe" id="subscribe">
+    <div class="subscribe-content">
+      <img src="./img/sword 1.svg" alt="" class="subscribe-sword-img">
+      <img src="./img/game-development 1.svg" alt="" class="subscribe-game-img">
+      <img src="./img/puzzle 1.svg" alt="" class="subscribe-puzzle-img">
+      <img src="./img/tic-tac-toe 1.svg" alt="" class="subscribe-tic-tac-toe-img">
+        <button type="button" class="close-subscribe-btn" id="closeSubscribeBtn"><img src="./img/cross.svg" alt=""></button>
+        <h2 class="subscribe-title">Дякую за підписку!</h2>
+    </div>
+   </div>
   <script src="./modal.js"></script>
 </body>
 </html>
+
+
+
+
